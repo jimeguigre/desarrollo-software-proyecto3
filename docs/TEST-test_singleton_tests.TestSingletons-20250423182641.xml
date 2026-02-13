@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test_singleton_tests.TestSingletons-20250423182641" tests="4" file="test_singleton_tests.py" time="0.006" timestamp="2025-04-23T18:26:42" failures="0" errors="0" skipped="0">
+	<testcase classname="test_singleton_tests.TestSingletons" name="test_account_manager_singleton" time="0.001" timestamp="2025-04-23T18:26:42"/>
+	<testcase classname="test_singleton_tests.TestSingletons" name="test_json_balance_store_singleton" time="0.002" timestamp="2025-04-23T18:26:42"/>
+	<testcase classname="test_singleton_tests.TestSingletons" name="test_json_deposit_store_singleton" time="0.001" timestamp="2025-04-23T18:26:42"/>
+	<testcase classname="test_singleton_tests.TestSingletons" name="test_json_transfer_store_singleton" time="0.001" timestamp="2025-04-23T18:26:42"/>
+</testsuite>
